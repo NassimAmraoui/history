@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test book</title>
+    <style>
+        body {
+           
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: rgb(181, 244, 201);
+        }
+
+        /* The flipbook container must have a fixed width and height */
+        .flipbook {
+            width: fit-content;
+            height: 500px;
+            border-radius: 8px;
+        }
+
+        /* Force images to perfectly fit each page */
+        .flipbook .page  {
+            width: 100%;
+            height: 100%;
+            background-color: antiquewhite;
+            border-radius: 8px;
+            cursor:pointer;
+            
+        }
+        
+      .flipbook p {
+            margin: 0;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            padding: 2rem;
+            direction: rtl;
+            
+        }
+     .flipbook .hard {
+        background-color: #8b0000; /* لون غلاف خشبي أو أحمر داكن */
+        color: white;
+        font-weight: bold;
+        box-sizing: border-box;
+        box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5); /* تأثير عمق الغلاف */
+    }
+    .hard img{
+        width: 100%;
+        height: 100%;
+    }
+    </style>
+</head>
+<body>
+
+    <div class="flipbook">
+        
+      
+        
+    </div>
+  
+    <script src="jquery.js"></script>
+    <script src="turn.js"></script>
+    <script src="script.js"></script>
+</script>
+   
+</body>
+</html>
